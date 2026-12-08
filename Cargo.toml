@@ -5,6 +5,6 @@ edition = "2024"
 
 [dependencies]
 anyhow = "1.0.105"
-serde = {version = "1.0.229", features = ["derive"]}
-toml = "1.2.3"
-uuid = { version = "1.29.3", features = ["v7", "fast-rng"] }
+#serde = {version = "1.0.229", features = ["derive"]}
+#toml = "1.2.3"
+uuid = { version = "1.29.3", features = ["v4", "fast-rng"] }
